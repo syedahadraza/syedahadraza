@@ -69,17 +69,19 @@ Python programming exercises and problem-solving practice.
 ---
 
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=syedahadra&show_icons=true&theme=tokyonight)
+<h2>📊 GitHub Statistics</h2>
 
-### Most Used Languages
+<img src="https://github-readme-stats.vercel.app/api?username=syedahadra&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=syedahadra&layout=compact&theme=tokyonight)
+<h3>Most Used Languages</h3>
 
-### Contribution Streak
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedahadra&layout=compact&theme=tokyonight" alt="Top Languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=syedahadra&theme=tokyonight)
+<h3>Contribution Streak</h3>
+
+<img src="https://streak-stats.demolab.com/?user=syedahadra&theme=tokyonight" alt="GitHub Streak" />
+
 
 ---
 
